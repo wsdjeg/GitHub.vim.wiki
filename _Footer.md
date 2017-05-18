@@ -1,0 +1,1 @@
+This is the _GitHub.vim_ wiki. [Wiki Home](https://github.com/wsdjeg/GitHub.vim/wiki)
